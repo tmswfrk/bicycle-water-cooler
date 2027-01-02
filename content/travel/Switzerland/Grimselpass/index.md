@@ -88,7 +88,7 @@ Gradually, you ascend up out of the trees (and tunnels) and you begin to notice 
 
 The climb does start to feel a bit longer at this point, though, so keep yourself prepared for that! You'll get close to the dams and eventually ascend up and over them into their respective lakes, both the Räterichsbodensee and the Grimselsee. It's so cool to see the road just snake its way up the side of what looks like rock, with cars lining the road at this point, showcasing where the road is going next.
 
-{{< yts id="IZcYjKOLlcw" alt="Stopping to view the new dam being built on Grimselsee" >}}
+{{< yt id="IZcYjKOLlcw" alt="Stopping to view the new dam being built on Grimselsee" vertical="true" >}}
 
 After a few final switchbacks, you make it to the top, at the Totensee! Apparently it's known as the "lake of the dead" due to a battle where the losing side was pushed back into it during the [first battle of Ulrichen in 1211](https://en.wikipedia.org/wiki/First_Battle_of_Ulrichen). Insane how much history exists in this region!
 

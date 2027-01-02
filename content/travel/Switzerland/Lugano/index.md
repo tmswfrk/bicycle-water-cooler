@@ -322,7 +322,7 @@ The restaurant is a bit overpriced, sure, but it's worth it to reward yourself w
 
 After your well-deserved beverage of choice, go back down and do yourself a favor and ride out along the shaded, paved path from the parking lot. It looks like it goes through some kind of private property or neighborhood, but it's paved all the way out to a magnificent viewpoint called the [Punto Panoramico](https://maps.app.goo.gl/jQx8zmWSTL4Mtt7n9), which overlooks all of Lugano.
 
-{{< yts id="xM6QXn6AAWg" alt="Cyclist selfie view describing the path to the Punto Panoramico just above Lugano, Switzerland on Monte Brè" >}}
+{{< yt id="xM6QXn6AAWg" alt="Cyclist selfie view describing the path to the Punto Panoramico just above Lugano, Switzerland on Monte Brè" vertical="true" >}}
 
 It's also quite interesting because you cross over the funicular that takes people up to the restaurant. I waited around to see one come by and it's truly a marvel at how steep that thing goes! And turns out there are a few "extra" stops along the way for construction and landscape workers. Pretty cool. I wonder how they felt when they saw a cyclist hanging out way out there!
 

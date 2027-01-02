@@ -1,6 +1,18 @@
-{{ $vid := .Get "id" }}
-{{ $title := .Get "title" }}
-{{ $alt := .Get "alt" }}
+{{- $vid := .Get "id" -}}
+{{- $title := .Get "title" -}}
+{{- $alt := .Get "alt" -}}
+{{- $isVertical := or (eq (.Get "vertical") "true") (eq (.Get "short") "true") (eq (.Get "orientation") "vertical") -}}
+
+{{- if $isVertical -}}
+<div class="youtube-short-video-container">
+    <iframe
+        src="https://www.youtube.com/embed/{{ $vid }}"
+        title="{{ $title }}" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+</div>
+{{- else -}}
 <p style='text-align:center'>
     <iframe height="421" width="100%" 
       title="{{ $title }}" 
@@ -26,3 +38,4 @@
         }
     </script>
 </p>
+{{- end -}}

@@ -112,7 +112,7 @@ I liked doing this climb in a bit more of a free-form fashion. The train access 
 
 The beauty on the south side of this climb was some of the best that I found on this trip, believe it or not. Perhaps it was golden hour that particular day, but the light cascading down through the valley and over the _many_ switchbacks was just something to admire and behold. There were basically no cars out there and it felt like the entire road was out there just for us.
 
-{{< yts id="Dyo7-bJHOG0" alt="Cycling the Gotthardpass to Airolo" >}}
+{{< yt id="Dyo7-bJHOG0" alt="Cycling the Gotthardpass to Airolo" vertical="true" >}}
 
 That being said, however, I _did_ find the cobbles still pretty jarring at speed. I had started to struggle at the start of the climb that day, so I felt more fatigued upon getting started, but definitely livened up a bit on the descent.
 

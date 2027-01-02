@@ -9,3 +9,56 @@
 {{- "<!-- Main Script -->" | safeHTML }}
 {{- $script := resources.Get "js/script.js" | minify}}
 <script src="{{ $script.Permalink }}" defer></script>
+{{- if .HasShortcode "strava" }}
+<script>
+(function () {
+  function loadStravaScript() {
+    if (window.__STRAVA_EMBED_BOOTSTRAP__) {
+      window.__STRAVA_EMBED_BOOTSTRAP__();
+      return;
+    }
+    if (document.querySelector('script[src="https://strava-embeds.com/embed.js"]')) {
+      return;
+    }
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://strava-embeds.com/embed.js';
+    document.body.appendChild(script);
+  }
+
+  function activateRollout(details) {
+    var deferred = details.querySelectorAll('.strava-embed-deferred');
+    if (!deferred.length) return;
+    deferred.forEach(function (el) {
+      el.classList.remove('strava-embed-deferred');
+      el.classList.add('strava-embed-placeholder');
+    });
+    loadStravaScript();
+  }
+
+  function initStravaRollouts() {
+    document.querySelectorAll('details.strava-rollout').forEach(function (details) {
+      if (details.dataset.stravaInit) return;
+      details.dataset.stravaInit = '1';
+      if (details.open) {
+        activateRollout(details);
+      }
+      details.addEventListener('toggle', function () {
+        if (details.open) {
+          activateRollout(details);
+        }
+      });
+    });
+    if (document.querySelector('.strava-embed-placeholder')) {
+      loadStravaScript();
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initStravaRollouts);
+  } else {
+    initStravaRollouts();
+  }
+})();
+</script>
+{{- end -}}
