@@ -220,7 +220,7 @@ People were out in the sun, on boats, having picnics, all just enjoying the day 
 
 The route taking me back to Zürich definitely took me a while, but it was so scenic just riding through the countryside, crossing into and out of so many small German / Swiss towns that all just looked so _traditional_.
 
-{{< yts id="2NY7XYWWofE" alt="Quintessential town square of Marthalen, Switzerland" >}}
+{{< yt id="2NY7XYWWofE" alt="Quintessential town square of Marthalen, Switzerland" vertical="true" >}}
 
 Definitely a day I won't forget any time soon. It took me a lot longer than a normal 107 km (67 mile) ride would typically take me, but with as many stops and things to see along the way, it made sense why it would take me longer.
 
@@ -247,7 +247,7 @@ It was super entertaining to ride and we got to loop back around several cows wh
 
 Descending down the other side took us to a small lake with some amazing views southward towards the [big mountains]({{< ref "/travel/Switzerland/Andermatt/index.md" >}}) that I was in a few days earlier.
 
-{{< yts id="NXoDz_9SIV8" alt="View from a farm near Hausen am Albis looking towards the Swiss Alps southward" >}}
+{{< yt id="NXoDz_9SIV8" alt="View from a farm near Hausen am Albis looking towards the Swiss Alps southward" vertical="true" >}}
 
 Just amazingly beautiful, but difficult to capture from so far away and on a phone.
 

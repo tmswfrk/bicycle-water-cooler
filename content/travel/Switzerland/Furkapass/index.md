@@ -110,4 +110,4 @@ There are obviously more options to consider here if you're willing to ride furt
 
 Check the map and the SBB mobile app for what you'd like to consider, read my [other blog about transit in Switzerland]({{< ref "/travel/Switzerland/Transit/index.md" >}}), and remember that most fast-traveling trains take you to Göschenen directly before requiring you to connect via an older line up the mountain further to Andermatt. It's actually an amazing ride through a valley of waterfalls, a glacial-fed river, and old stone bridges, like something out of Lord of the Rings!
 
-{{< yts id="VVgXpTXT5zE" >}}
+{{< yt id="VVgXpTXT5zE" vertical="true" >}}

@@ -1,27 +1,34 @@
-<!-- layouts/shortcodes/strava_embed.html -->
-{{ $id := .Get "id" }}
+<!-- layouts/shortcodes/strava.html -->
+{{- $id := .Get "id" -}}
+<!-- Newer strava activities require a per-activity token -->
+{{- $token := .Get "token" -}}
+{{- $title := .Get "title" | default "Click to View Strava Activity" -}}
+{{- $open := eq (.Get "open") "true" -}}
 
-<div
-  class="strava-embed-wrapper">
-  <div
-    class="strava-embed-placeholder"
-    data-embed-type="activity"
-    data-embed-id="{{ $id }}"
-    data-style="standard">
+<details class="strava-rollout"{{ if $open }} open{{ end }}>
+  <summary class="strava-rollout-summary">
+    <span class="strava-rollout-label">
+      <svg class="strava-rollout-icon" width="16" height="16" viewBox="0 0 24 24" fill="#fc5200" aria-hidden="true">
+        <path d="M15.387 17.944l-2.089-4.116h-3.065L15.387 24l5.15-10.172h-3.066m-7.008-5.599l2.836 5.598h4.172L10.463 0l-7 13.828h4.169"/>
+      </svg>
+      <span class="strava-rollout-title">{{ $title }}</span>
+    </span>
+    <span class="strava-rollout-toggle" aria-hidden="true">
+      <svg class="strava-rollout-chevron" width="16" height="16" viewBox="0 0 20 20" fill="none">
+        <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </summary>
+
+  <div class="strava-rollout-body">
+    <div class="strava-embed-wrapper">
+      <div
+        class="{{ if $open }}strava-embed-placeholder{{ else }}strava-embed-deferred{{ end }}"
+        data-embed-type="activity"
+        data-embed-id="{{ $id }}"
+        data-style="standard"
+        {{ with $token }}data-token="{{ . }}"{{ end }}>
+      </div>
+    </div>
   </div>
-</div>
-
-<script async src="https://strava-embeds.com/embed.js"></script>
-
-<style>
-.strava-embed-wrapper iframe {
-  width: 100% !important;
-  max-width: 100% !important;
-}
-
-.strava-embed-wrapper {
-  max-width: 800px;
-  margin: 0 auto;
-}
-
-</style>
+</details>

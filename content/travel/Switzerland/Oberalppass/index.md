@@ -93,7 +93,7 @@ As I reflect back on this climb, I really did enjoy just how accessible and beau
 
 Watching the cable cars go up and over the mountain north of us was fun as well. We were all just so impressed by, despite being in the high mountains of the Swiss Alps, the region was just so _accessible_.
 
-{{< yts id="bKYWPxT3NLw" >}}
+{{< yt id="bKYWPxT3NLw" vertical="true" >}}
 
 We were able to appreciate the region even more on one of the following days when we took a day off the bikes and rode the train to [Disentis](https://maps.app.goo.gl/9VwzWFf89oqV9NLw8). We had delicious food at a [small restaurant](https://maps.app.goo.gl/edezkaC1fZWunxQX8) and wandered around the [Kloster Disentis](https://maps.app.goo.gl/EpXkksoCur5JdXcCA), an abbey with a museum and its own bar (awesome idea, by the way).
 

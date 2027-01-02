@@ -73,3 +73,92 @@
     width: 100%;
     height: 100%;
   }
+
+/* Strava activity rollout widget */
+.strava-rollout {
+  max-width: 800px;
+  margin: 1.5rem auto;
+  border: 1px solid #e5e5e5;
+  border-left: 3px solid #fc5200;
+  border-radius: 6px;
+  background: #fbfbfb;
+  overflow: hidden;
+}
+
+.strava-rollout-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  transition: background-color 0.15s ease;
+}
+
+.strava-rollout-summary::-webkit-details-marker {
+  display: none;
+}
+
+.strava-rollout-summary::marker {
+  content: "";
+}
+
+.strava-rollout-summary:hover {
+  background-color: #f3f3f3;
+}
+
+.strava-rollout[open] > .strava-rollout-summary {
+  border-bottom: 1px solid #e5e5e5;
+  background-color: #f7f7f7;
+}
+
+.strava-rollout-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.strava-rollout-icon {
+  flex-shrink: 0;
+}
+
+.strava-rollout-title {
+  line-height: 1.3;
+}
+
+.strava-rollout-toggle {
+  display: inline-flex;
+  align-items: center;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.strava-rollout-chevron {
+  transition: transform 0.2s ease;
+}
+
+.strava-rollout[open] .strava-rollout-chevron {
+  transform: rotate(180deg);
+}
+
+.strava-rollout-body {
+  padding: 16px;
+  background: #fff;
+}
+
+.strava-embed-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.strava-embed-wrapper iframe {
+  width: 100% !important;
+  max-width: 100% !important;
+  display: block;
+}
